@@ -16,6 +16,18 @@ $app = new Illuminate\Foundation\Application(
 );
 
 if (isset($_ENV['VERCEL']) || isset($_SERVER['VERCEL'])) {
+    foreach ([
+        '/tmp/storage/framework/cache/data',
+        '/tmp/storage/framework/sessions',
+        '/tmp/storage/framework/views',
+        '/tmp/storage/logs',
+        '/tmp/bootstrap/cache',
+    ] as $dir) {
+        if (! is_dir($dir)) {
+            mkdir($dir, 0777, true);
+        }
+    }
+
     $app->useStoragePath('/tmp/storage');
 }
 

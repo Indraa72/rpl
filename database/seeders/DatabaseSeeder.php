@@ -12,6 +12,10 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
+        if (User::exists()) {
+            return;
+        }
+
         $admin = User::create(['name' => 'Administrator', 'username' => 'admin', 'password' => 'admin123', 'role' => 'admin']);
         $dewi = User::create(['name' => 'Dewi Lestari', 'username' => 'dewi', 'password' => 'petugas123', 'role' => 'petugas']);
         $raka = User::create(['name' => 'Raka Pratama', 'username' => 'raka', 'password' => 'petugas123', 'role' => 'petugas']);
