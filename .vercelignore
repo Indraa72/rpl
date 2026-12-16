@@ -1,0 +1,11 @@
+/vendor
+/node_modules
+/tests
+/docs
+.env
+.env.*
+!.env.example
+storage/logs/*.log
+storage/framework/views/*.php
+storage/framework/sessions/*
+storage/framework/cache/data/*
