@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D3138"/>
+      <stop offset="100%" stop-color="#141619"/>
+    </linearGradient>
+    <linearGradient id="scooter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F9A93B"/>
+      <stop offset="100%" stop-color="#D17816"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgM)"/>
+  <!-- City horizon glow -->
+  <rect x="0" y="255" width="400" height="145" fill="#1D2026"/>
+  <line x1="0" y1="255" x2="400" y2="255" stroke="#F9A93B" stroke-width="2" opacity="0.4"/>
+  <!-- Shadow -->
+  <ellipse cx="205" cy="308" rx="125" ry="16" fill="#090A0C" opacity="0.8"/>
+  <!-- Rear wheel -->
+  <circle cx="115" cy="272" r="38" fill="#111316" stroke="#343A44" stroke-width="6"/>
+  <circle cx="115" cy="272" r="18" fill="#8C96A5"/>
+  <!-- Front wheel -->
+  <circle cx="294" cy="272" r="38" fill="#111316" stroke="#343A44" stroke-width="6"/>
+  <circle cx="294" cy="272" r="18" fill="#8C96A5"/>
+  <!-- Exhaust & engine -->
+  <path d="M126 266 L192 254 L200 268 L128 278 Z" fill="#4E5663"/>
+  <!-- Scooter body -->
+  <path d="M88 214 C96 196 128 190 164 198 L194 226 L236 226 L252 152 L282 152 L292 214 L268 258 L194 258 L168 228 L98 228 Z" fill="url(#scooter)"/>
+  <!-- Seat -->
+  <path d="M104 194 C122 182 162 182 186 194 L182 206 L102 206 Z" fill="#181A1F"/>
+  <!-- Handlebar & mirror -->
+  <path d="M242 134 L276 134 L270 152 L248 152 Z" fill="#23272F"/>
+  <line x1="252" y1="134" x2="238" y2="112" stroke="#B8C0CC" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="233" cy="110" rx="12" ry="7" fill="#D5DCE6"/>
+  <!-- Headlight -->
+  <path d="M282 174 L302 182 L296 202 L278 198 Z" fill="#FFF7D6"/>
+  <!-- Front fork -->
+  <line x1="274" y1="210" x2="294" y2="272" stroke="#B8C0CC" stroke-width="8" stroke-linecap="round"/>
+</svg>
