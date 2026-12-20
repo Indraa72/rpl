@@ -52,12 +52,6 @@
             </div>
 
             <button type="submit" class="btn btn-utama btn-blok">Masuk</button>
-
-            <div class="contoh-akun">
-                Akun contoh<br>
-                Admin: <b class="mono">admin</b> / <b class="mono">admin123</b><br>
-                Petugas: <b class="mono">dewi</b> / <b class="mono">petugas123</b>
-            </div>
         </form>
     </section>
 </div>
