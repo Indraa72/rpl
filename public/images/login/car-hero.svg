@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F9A93B"/>
+      <stop offset="55%" stop-color="#D97324"/>
+      <stop offset="100%" stop-color="#2B2623"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F7FA"/>
+      <stop offset="55%" stop-color="#CBD2DC"/>
+      <stop offset="100%" stop-color="#7B8594"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3C4858"/>
+      <stop offset="100%" stop-color="#19202B"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#sky)"/>
+  <!-- Sun glow -->
+  <circle cx="95" cy="95" r="56" fill="#FFE2A8" opacity="0.35"/>
+  <!-- Road -->
+  <path d="M0 265 L400 245 L400 400 L0 400 Z" fill="#222428"/>
+  <path d="M0 325 L400 310" stroke="#F9A93B" stroke-width="4" stroke-dasharray="24 18" opacity="0.65"/>
+  <!-- Car shadow -->
+  <ellipse cx="205" cy="306" rx="145" ry="22" fill="#0B0C0E" opacity="0.72"/>
+  <!-- SUV / MPV body (3/4 front view) -->
+  <path d="M58 242 C58 220 72 204 98 198 L138 148 C148 136 164 132 186 132 L276 132 C298 132 314 142 326 162 L346 198 C356 208 360 226 356 248 L350 272 C348 280 340 284 330 284 L74 284 C62 284 56 276 56 264 Z" fill="url(#body)"/>
+  <!-- Windshield & side windows -->
+  <path d="M144 152 L176 140 L264 140 L292 162 L310 194 L124 194 Z" fill="url(#glass)"/>
+  <path d="M190 140 L204 140 L204 194 L190 194 Z" fill="#252C37"/>
+  <!-- Grille & bumper -->
+  <rect x="64" y="226" width="84" height="32" rx="8" fill="#1E232B"/>
+  <line x1="72" y1="236" x2="140" y2="236" stroke="#8C96A5" stroke-width="2"/>
+  <line x1="72" y1="246" x2="140" y2="246" stroke="#8C96A5" stroke-width="2"/>
+  <!-- Headlights -->
+  <path d="M62 212 L96 206 L104 220 L62 222 Z" fill="#FFF7D6"/>
+  <path d="M150 206 L194 210 L188 222 L146 220 Z" fill="#FFF7D6"/>
+  <!-- Lower trim -->
+  <path d="M58 264 L352 264 L348 282 L64 282 Z" fill="#1A1D22"/>
+  <!-- Wheels -->
+  <circle cx="122" cy="282" r="34" fill="#141619"/>
+  <circle cx="122" cy="282" r="20" fill="#B8C0CC"/>
+  <circle cx="122" cy="282" r="8" fill="#2B3038"/>
+  <circle cx="292" cy="282" r="34" fill="#141619"/>
+  <circle cx="292" cy="282" r="20" fill="#B8C0CC"/>
+  <circle cx="292" cy="282" r="8" fill="#2B3038"/>
+</svg>
